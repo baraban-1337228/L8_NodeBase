@@ -1,0 +1,30 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --env-file=.env.development index.js",
+    "build": "node --env-file=.env.production index.js",
+    "deploy": "node --env-file=.env.domain index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baraban-1337228/L8_NodeBase.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/baraban-1337228/L8_NodeBase/issues"
+  },
+  "homepage": "https://github.com/baraban-1337228/L8_NodeBase#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
